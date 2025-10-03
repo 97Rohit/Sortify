@@ -22,7 +22,7 @@
 
 Here’s a sneak peek of Sortify in action:
 
-![Sortify Screenshot](assets/Screenshot 2025-10-03 124442.png)
+![Sortify Screenshot](assets/Screenshot%202025-10-03%20124442.png)
 
 ---
 
